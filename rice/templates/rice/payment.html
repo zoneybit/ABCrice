@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Order Rice</h2>
+
+<form method="POST">
+
+{% csrf_token %}
+
+<input type="text"
+name="name"
+placeholder="Your Name">
+
+<input type="email"
+name="email"
+placeholder="Email">
+
+<input type="number"
+name="amount"
+placeholder="Amount">
+
+<button type="submit">
+Pay with Paystack
+</button>
+
+</form>
+
+{% endblock %}
